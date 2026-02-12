@@ -1,0 +1,168 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Navigation */
+nav {
+    background-color: #0f0f0f;
+    opacity: 0.92;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.9rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+    border-radius: 6px;
+}
+
+nav li a:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+nav li a:active,
+nav li a:focus {
+    background-color: #04AA6D;
+    outline: none;
+}
+
+/* Main content & form section */
+.section {
+    min-height: 100vh;
+    padding: 4rem 1.5rem 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.form-container {
+    max-width: 620px;
+    width: 100%;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    padding: 2.5rem 2rem;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 2.1rem;
+    margin-bottom: 0.8rem;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+.intro {
+    text-align: center;
+    color: #555;
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+}
+
+/* Form styling */
+.prayer-form {
+    display: grid;
+    gap: 1.6rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #222;
+}
+
+.optional {
+    font-weight: normal;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.required {
+    color: #e63946;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background-color: #fafafa;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #04AA6D;
+    box-shadow: 0 0 0 3px rgba(4, 170, 109, 0.15);
+    background-color: white;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin-top: 1rem;
+}
+
+button:hover {
+    background-color: #038c5a;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(4, 170, 109, 0.25);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(4, 170, 109, 0.2);
+}
+
+.form-note {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 1.2rem;
+}
